@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanika's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer>
+    // Highlight active tab on scroll
+    window.addEventListener('scroll', () => {
+      const sections = document.querySelectorAll('section');
+      const navLinks = document.querySelectorAll('nav ul li a');
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 80;
+        if (pageYOffset >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">Sanika.</h1>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2><span class="dark-name">Hi, I'm Sanika Telalwar</span></h2>
+      <p class= "hero-subtext">IT Engineering Student | Problem Solver | Tech Enthusiast</p>
+      <br />
+       <div class="btn-container">
+      <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am an IT engineering student with a keen interest in exploring the evolving world of technology. I aim to apply my learning in meaningful ways and contribute to projects that encourage innovation and problem-solving.
+
+
+    </p>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Job Portal</h3>
+        <p>A full-stack portal connecting job seekers to recruiters. Built with HTML, CSS, Javascript & Mongodb.</p>
+      </div>
+      <div class="project-card">
+        <h3>QR Attendance</h3>
+        <p>Built a QR-based attendance tracker using Python and Tkinter with database integration.</p>
+      </div>
+      <div class="project-card">
+        <h3>My Portfolio</h3>
+        <p>This portfolio website is designed to show my work ,SDkills and learning.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+  <h2>My Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">Java</div>
+    <div class="skill-card">C</div>
+    <div class="skill-card">C++</div>
+    <div class="skill-card">GitHub</div>
+  </div>
+</section>
+
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+       <p>Email: sanika@gmail.com</p>
+       <p>contact No. : 123-456-7890</p>
+    </form>
+    <div class="socials">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" alt="LinkedIn" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="GitHub" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" /></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sanika Telalwar. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
